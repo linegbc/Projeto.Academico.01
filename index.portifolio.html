@@ -1,0 +1,220 @@
+<!DOCTYPE html> <!-- Linguagem utilizada-->
+<html lang="pt-br"> <!-- definição do Indioma--> 
+    <head> <!-- Parte não visivel do Site --> 
+        <meta charset="UTF-8"> <!-- Adição de simbulos e sinais-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Escala das letras do site -->
+        <title>Portfolio</title><!-- Nome interno do site-->
+        <!--  Links dos Bootstraps Importados para o site  -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- Bootstrap CSS --> 
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>   <!-- Bootstrap JS --> 
+        <!--https://www.w3schools.com/bootstrap5/tryit.asp?filename=trybs_default&stacked=h-->
+        <!--https://www.w3schools.com/bootstrap5/tryit.asp?filename=trybs_card_image&stacked=h-->
+        <!--https://www.w3schools.com/bootstrap5/tryit.asp?filename=trybs_navbar_dropdown&stacked=h-->
+
+        <link rel="stylesheet" href="style.css">
+    </head> 
+
+    <body> <!-- Inicioda area visual do site e local aonde estara localizado o titulo do site, e também algumas informações sobre o time--> 
+
+        <!-- Inicio do cabeçalho-->  
+        <header class="cabecario">
+                <h1>Portfolio</h1>
+        </header>
+
+        </header>
+
+        <nav class="navbar navbar-expand-sm minha-navbar"> <!--https://www.w3schools.com/bootstrap5/tryit.asp?filename=trybs_navbar_dropdown&stacked=h-->
+            <div class="container-fluid">
+                <img src="Imagens/Uninassau.png" class="logo-navbar">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav" style="margin-left: 20px;">
+                        <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Projetos.html">Projetos</a> <!--Link que levara para o site de projetos-->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Dropdown</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Link</a></li>
+                                <li><a class="dropdown-item" href="#">Another link</a></li>
+                                <li><a class="dropdown-item" href="#">A third link</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <div class="container mt-5"> <!-- https://www.w3schools.com/bootstrap5/tryit.asp?filename=trybs_default&stacked=h -->
+                <div class="row">
+
+                    <!-- Card da pessoa 1 -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                          
+                        <div class="card text-center card-perfil"> <!-- https://www.w3schools.com/bootstrap5/tryit.asp?filename=trybs_card_image&stacked=h -->
+                            <img src="Imagens/Aline2.png" class="img-perfil rounded-circle mb-3" alt="Foto Aline"> <!-- Edição da foto-->
+                            <div class="card-body">
+                                <h2 class="card-title">Aline Guedes</h2>  <!--  Nome da pessoa 1 do card -->
+                                <p class="card-text"> Esforçada, Determinada e Legal</p> <!--  Texto generio -->
+                            </div>
+                        </div>
+
+                        <section class="p-3 secao-texto">
+                            <h3>Sobre mim</h3>
+                            <p>Eu sou alguém que gosta de entender tudo nos detalhes. 
+                               Quando começo algo, quero clareza, organização e um resultado que faça sentido. 
+                            </p>Sou curiosa, um pouco teimosa e só paro quando vejo que ficou do jeito que imaginei.
+                               Aprender e melhorar sempre me atraem, então estou sempre revisando, ajustando e indo atrás do que preciso para evoluir. 
+                               No fim, o que mais quero é crescer e construir algo que realmente valha a pena.</p>
+                        </section>
+                        <!-- Linguagems Dominadas da pessoa 1-->
+                        <section class="p-3 secao-box">
+                            <div class="box">
+                                <h5 class="text-center"> <b>Linguagems Dominadas</b></h5>
+                                <div class="icons">
+                                <img src="Imagens/HTML.png" alt="HTML">
+                                <img src="Imagens/css.png" alt="css">
+
+                            </div>
+                        </section>
+                        <section class="p-3 secao-texto">
+
+                            <!-- Contatos da pessoa 1-->
+                            <h3> Contatos </h3>
+                        <div class="contato">
+                            <img src="Imagens/phone-call.png" alt="Telefone" style="width: 24px; height: 24px;">
+                            <span>(81) 98888-7777</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+                            <img src="Imagens/email.png" 
+                            alt="Email" style="width: 24px; height: 24px;">
+                            <span>exemplo123@gmail.com</span>
+                        </div>
+                            <a href="https://www.instagram.com/linegbc123/" target="_blank">
+                            <img src="Imagens/instagram.png" alt="Instagram" style="width: 40px; height: 40px;">
+                            </a>
+                            <a href="https://www.linkedin.com/in/aline-guedes-6958732b9/" target="_blank">
+                            <img src="Imagens/linkedin.png" 
+                            alt="Linkedin"
+                            style="width: 40px; height: 40px;">
+                            </a>
+                        </section>
+                    </div>
+
+
+                    <!-- Card da pessoa 2 -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+
+                        <div class="card text-center card-perfil">
+                            <img src="Imagens/Lucas.jpeg" class="img-perfil rounded-circle mb-3" alt="Foto Lucas">
+                            <div class="card-body">
+                                <h2 class="card-title">Lucas Rodrigo</h2>
+                                <p class="card-text">Criativo, Esforçado e Adaptativo</p>
+                            </div>
+                        </div>
+
+                        <section class="p-3 secao-texto">
+                            <h3> Sobre mim</h3>
+                            <p> Em boas horas sou uma pessoa bastante criativa, me encaixo melhor na area de desing, pos costumo desenhar muito, mas resolvi aprender
+                                 mais sobre a area de programação, para que eu seja alguem mais versatil.</p>
+                            <p>Acredito no poder do trabalho duro e do aprendizado para fazer a diferença em cada oportunidade. Pretendo aproveitar ao máximo
+                                 cada experiência e desafios que vão ser entregues, para que assim eu consiga ser um bom profissional
+                                 e contribuir de maneira boa para os meus colegas de equipe.</p>
+                        </section>
+                        <!-- Linguagems da pessoa 2-->
+                        <section class="p-3 secao-box">
+                            <div class="box">
+                                <h5 class="text-center"> <b>Linguagems Dominadas</b></h5>
+                            <div class="icons">
+                                <img src="Imagens/css.png" alt="css">
+                                <img src="Imagens/worm.png" alt="Python">
+                            </div>
+                        </section>
+
+                        <!-- Contatos da pessoa 2-->
+                        <section class="p-3 secao-texto">
+                            <h3>Contatos</h3>
+                        <div class="contato">
+                            <img src="Imagens/phone-call.png" alt="Telefone" style="width: 24px; height: 24px;">
+                            <span>(81) 98888-7777</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+                            <img src="Imagens/email.png" 
+                            alt="Email" style="width: 24px; height: 24px;">
+                            <span>exemplo123@gmail.com</span>
+                        </div>
+                            
+                            <a href="https://www.instagram.com/zukas_.sktch/" target="_blank">
+                            <img src="Imagens/instagram.png" 
+                            alt="Instagram"
+                            style="width: 40px; height: 40px;">
+                            </a>
+                            <a href="https://www.linkedin.com/in/lucas-rodrigo-112485350/" target="_blank">
+                            <img src="Imagens/linkedin.png" alt="Linkedin" style="width: 40px; height: 40px;">
+                            </a>
+                        </section>
+
+                    </div>
+
+                    <!-- Card da Pessoa 3 -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+
+                        <div class="card text-center card-perfil">
+                            <img src="Imagens/João.webp" class="img-perfil rounded-circle mb-3" alt="Foto João">
+                            <div class="card-body">
+                                <h2 class="card-title">João Guilherme</h2>
+                                <p class="card-text"> Flexivel, Empenhado e Criativo</p>
+                            </div>
+                        </div>
+                        <section class="p-3 secao-texto">
+                            <h3>Sobre mim</h3>
+                            <p>Sou um desenvolvedor back-end em formação, com foco em lógica, estrutura e funcionamento interno das aplicações. </p>
+                            <p>    Apesar de atuar principalmente no back-end, também contribuo no processo criativo do front-end e tenho conhecimentos básicos de CSS. Estou sempre aberto a aprender novas
+                                tecnologias e melhorar minhas habilidades, buscando evoluir a cada projeto.</p>
+                        </section>
+                        <!-- Linguagems da pessoa 3-->
+                        <section class="p-3 secao-box">
+                            <div class="box">
+                                <h5 class="text-center"> <b>Linguagems Dominadas</b></h5>
+                                <div class="icons">
+                                <img src="Imagens/worm.png" alt="Python">
+                                <img src="Imagens/css.png" alt="css">
+                        </div>
+                        </section>
+                        <section class="p-3 secao-texto">
+
+                            <!-- Contatos da pessoa 3-->
+                            <h3> Contatos </h3>
+                        <div class="contato">
+                            <img src="Imagens/phone-call.png" alt="Telefone" style="width: 24px; height: 24px;">
+                            <span>(81) 98888-7777</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
+                            <img src="Imagens/email.png" 
+                            alt="Email" style="width: 24px; height: 24px;">
+                            <span>exemplo123@gmail.com</span>
+                        </div>
+                            <a href="https://www.instagram.com/joaofuszy/" target="_blank">
+                            <img src="Imagens/instagram.png" alt="Instagram" style="width: 40px; height: 40px;">
+                            </a>
+                            <a href="https://github.com/fuszy3" target="_blank">
+                            <img src="Imagens/github.png" alt="Github" style="width: 40px; height: 40px;">
+                            </a>
+                        </section>
+
+                    </div>
+
+                </div>
+            </div>
+        </main>
+        <!-- Rodapé -->
+         <footer> 
+            <h5 class="copy">&copy; Todos os direitos reservados</h5>
+            <p class="criadores"> Esse site foi produzido com o intuito academico, para testar nossas habilidades na area de front-end</p>  
+            <p class="criadores"><b>Desenvolvido por: Aline Guedes, João Guilherme e Lucas Rodrigo</b></p> 
+        </footer> 
+    </body> 
+</html>

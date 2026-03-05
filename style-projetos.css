@@ -1,0 +1,151 @@
+* { /* Edição na pagina inteira*/
+    margin: 0; /* Espaçamento entre os elementos */
+    padding: 0; /* Espaçamento entre as bordas da pagina */
+    box-sizing: border-box;
+}
+
+.minha-navbar {
+  background-color: #c2a878; /* Coloração  */
+}
+
+/*.logo-navbar {
+  width: 8000px;
+  height: auto;
+} */
+
+body { /* Alteração no plano de fundo do site */
+    background-color: #bac7dd; /* Coloração  */
+}
+
+
+.cabecario { /* CABEÇARIO */
+    width: 100%; /* Espaço que o cabeçalho vai ocupar (Largura) */
+    height: 100px; /* Espaço que o cabeçalho vai ocupar (Altura) */
+    background-color: #254e70; /* Coloração  */
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Alinhamento dos items */
+    padding: 20px; /* espaçamento */
+    text-align: center; /* Alinhamento do texto */
+}
+
+.cabecario h1 { /* Edição do titulo "Portifolio" */
+    font-size: 75px; /* Tamanho da fonte */
+    color: white; /* Coloração das lestras */
+    margin: 0; /* Espaçamento entre os elementos */
+    font-weight: 700; /* Tamanho da fonte da fonte */
+}
+
+/* NAVBAR */
+.minha-navbar {
+    background-color: #37718E; /* Coloração  */
+    padding: 2px 10px; /* Alteração de largura e altura  */
+}
+
+/* Logo da uninassau */
+.minha-navbar .logo-navbar { 
+    width: 80px; /* largura */
+    height: 80px; /* altura */
+}
+
+.minha-navbar .nav-link {
+    color: #fff;
+    margin-right: 15px;
+}
+
+.minha-navbar .nav-link {
+    color: #fff; /* Coloração  */
+    margin-right: 15px; /* Espaçamento entre os elementos */
+}
+
+
+/*---CARDS---*/
+
+/* Estrutura geral */
+.sub-titulo { /* "Projeto" */
+    color: #000000; /* Coloração  */
+    font-size: 40px; /* tamoanho da fonte */
+}
+
+#conteudo {
+    display: grid;
+    gap: 48px; /* Espaçamento entre os itens */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* é o numero ea largura das colunas */
+}
+
+.projeto { /* cards de projetos */
+  display: flex;
+  flex-direction: column; /* imagens não vão mais tentar ficar ao lado */
+  gap: 32px; /* Espaçamento entre os itens */
+  background-color: #fff; /* Coloração  */
+  padding: 24px; /* espaçamento */
+  border-radius: 12px; /* Alteração da margem */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Coloração  */
+  align-items: flex-start; /* alinhamento dos itens */
+  margin-top: 25px; /* espaçamento da parte de cima */
+}
+
+.container-imagens {
+    display: flex;
+    flex-direction: column; /* coloca uma abaixo da outra */
+    align-items: center; /* centraliza */
+    gap: 20px; /* espaço entre as imagens */
+    margin-top: 20px;
+}
+
+.Prints {
+    width: 100%; /* ocupa toda a largura disponível do card */
+    max-width: 600px; /* tamanho máximo */
+    height: auto; /* mantém proporção */
+    border-radius: 8px;
+}
+
+
+/* Texto */
+
+.titulo {
+    font-size: 28px; /* tamanho da fonte */
+    color: #3b2f2f; /*coloração*/
+}
+
+.criador {
+    color: #000000; /* Coloração  */
+    margin-bottom: 12px; /*espaçamento entre os textos */
+}
+
+.descricao {
+    color: #000000cc; /* Coloração  */
+    font-size: 16px; /* Tamanho da fonte */
+    line-height: 1.5;
+    margin: 12px 0 20px 0; /* tamanho da margem*/
+}
+
+.link {
+    text-decoration: none;
+    color: #000000; /* Coloração  */
+    font-weight: bold; /* peso da fonte*/
+}
+
+.link:hover {
+    color: #ffd200; /* Coloração  */
+}
+
+.minha-navbar .nav-link {
+    color: #fff; /* Coloração  */
+    margin-right: 15px; /* Espaçamento entre os elementos */
+}
+
+.minha-navbar .nav-link:hover { /* Interação quando o mouse estiver em cima */
+    color: #ffd200; /* Coloração  */
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+footer {
+    background: #254e70; /* Coloração  */
+    color: #fff; /* Coloração  */
+    padding: 15px 0;
+    margin-top: 50px;
+    text-align: center;
+}
